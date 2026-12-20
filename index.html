@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#12101a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="デイリークエスト">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<title>デイリークエスト</title>
+<meta name="claude:search" content="毎日3つのクエスト（運動・勉強・家事）をこなして経験値をため、レベルを上げていく習慣化アプリ。完了ボタンを押すとXPが入り、連続日数・称号・バッジ・履歴カレンダーで記録を振り返れる。RPG風の暗い画面に金色のアクセント。ゲーミフィケーションのToDo・ハビットトラッカー。">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hud" id="hud" aria-label="ステータス"></header>
+<main id="app" class="main" tabindex="-1"></main>
+<nav class="tabbar" aria-label="メニュー">
+  <a href="#/home" class="tab" data-tab="home"><span class="tab-ico" aria-hidden="true">⚔️</span>クエスト</a>
+  <a href="#/history" class="tab" data-tab="history"><span class="tab-ico" aria-hidden="true">📅</span>履歴</a>
+  <a href="#/achievements" class="tab" data-tab="achievements"><span class="tab-ico" aria-hidden="true">🏆</span>実績</a>
+  <a href="#/settings" class="tab" data-tab="settings"><span class="tab-ico" aria-hidden="true">⚙️</span>設定</a>
+</nav>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<div id="modal-root"></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

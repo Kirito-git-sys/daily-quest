@@ -1,0 +1,9 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>背景イラスト一覧（確認用）</title>
+<style>body{background:#12101a;color:#eee;font:13px sans-serif;margin:8px}div{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}figure{margin:0}img{width:100%;height:auto;display:block;border-radius:8px}</style>
+<div id="g"></div>
+<script>
+const names=['fit-dawn','fit-sea','fit-forest','stu-stars','stu-tower','stu-milkyway','hom-cottage','hom-hills','hom-village','rare-aurora','rare-nebula','boss-dragon','boss-volcano'];
+document.getElementById('g').innerHTML=names.map(n=>`<figure><img src="../img/${n}.svg"><figcaption>${n}</figcaption></figure>`).join('');
+</script>
